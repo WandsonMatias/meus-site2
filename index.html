@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esboços Bíblicos - Plataforma de Estudo</title>
+    <meta name="description" content="Plataforma para criação e compartilhamento de esboços bíblicos">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Esboços Bíblicos">
+    <meta property="og:description" content="Plataforma para criação e compartilhamento de esboços bíblicos">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seuusuario.github.io/esbocos-biblicos">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-book-bible"></i>
+                <span>Esboços Bíblicos</span>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#features">Funcionalidades</a></li>
+                    <li><a href="#demo">Demonstração</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#" onclick="showLoginModal()">Entrar</a></li>
+                </ul>
+            </nav>
+            
+            <div class="user-actions">
+                <button class="btn btn-outline" onclick="showLoginModal()">Entrar</button>
+                <button class="btn btn-primary" onclick="showRegisterModal()">Cadastrar</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Crie e Compartilhe Esboços Bíblicos</h1>
+            <p>Uma plataforma completa para estudo bíblico, criação de esboços e compartilhamento de conhecimento.</p>
+            <button class="btn btn-primary btn-large" onclick="showRegisterModal()">Começar Agora</button>
+        </div>
+    </section>
+
+    <!-- Estatísticas -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Esboços Criados</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number">1.2k</div>
+                    <div class="stat-label">Usuários</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-number">2.5k</div>
+                    <div class="stat-label">Curtidas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="stat-number">800+</div>
+                    <div class="stat-label">Comentários</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="section" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Funcionalidades Principais</h2>
+<p>Descubra tudo que nossa plataforma oferece para aprimorar seu estudo bíblico</p>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <h3>Editor Avançado</h3>
+                    <p>Crie esboços com formatação rica, inserção de versículos e salvamento automático.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bible"></i>
+                    </div>
+                    <h3>Biblioteca Bíblica</h3>
+                    <p>Acesso a múltiplas versões da Bíblia com busca por livros, capítulos e versículos.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Organização</h3>
+                    <p>Categorize por livro, tema ou preletor. Encontre rapidamente o que precisa.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Comunidade</h3>
+                    <p>Compartilhe conhecimento, comente e interaja com outros estudiosos.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Totalmente Responsivo</h3>
+                    <p>Acesse de qualquer dispositivo - desktop, tablet ou smartphone.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Privacidade</h3>
+                    <p>Controle a visibilidade dos seus esboços - públicos, privados ou rascunhos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demonstração -->
+    <section class="section bg-light" id="demo">
+        <div class="container">
+            <div class="section-title">
+                <h2>Experimente o Editor</h2>
+                <p>Veja como é fácil criar esboços bíblicos com nossa plataforma</p>
+            </div>
+            
+            <div class="demo-container">
+                <div class="editor-preview">
+                    <div class="editor-toolbar-preview">
+                        <button class="tool-btn"><i class="fas fa-bold"></i></button>
+                        <button class="tool-btn"><i class="fas fa-italic"></i></button>
+                        <button class="tool-btn"><i class="fas fa-underline"></i></button>
+                        <button class="tool-btn"><i class="fas fa-list-ul"></i></button>
+                        <button class="tool-btn"><i class="fas fa-list-ol"></i></button>
+                        <button class="tool-btn"><i class="fas fa-bible"></i></button>
+                    </div>
+                    <div class="editor-content-preview">
+                        <h3>Exemplo de Esboço</h3>
+                        <p>✨ <strong>Recursos disponíveis:</strong></p>
+                        <ul>
+                            <li>Formatação de texto completa</li>
+                            <li>Inserção de versículos bíblicos</li>
+                            <li>Organização por categorias</li>
+                            <li>Salvamento automático</li>
+</ul>
+                        <blockquote>
+                            "Porque Deus tanto amou o mundo que deu o seu Filho Unigênito..." - João 3:16
+                        </blockquote>
+                    </div>
+                </div>
+                
+                <div class="demo-actions">
+                    <h3>Pronto para começar?</h3>
+                    <p>Junte-se à nossa comunidade de estudiosos da Bíblia</p>
+                    <button class="btn btn-primary btn-large" onclick="showRegisterModal()">
+                        Criar Minha Conta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre o Projeto</h2>
+                <p>Conheça a missão por trás dos Esboços Bíblicos</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Nossa Missão</h3>
+                    <p>Facilitar o estudo e compartilhamento da Palavra de Deus através de uma plataforma moderna e acessível.</p>
+                    
+                    <h3>Para Quem?</h3>
+                    <ul>
+                        <li>🎯 <strong>Pregadores e Pastores:</strong> Organize suas pregações</li>
+                        <li>📚 <strong>Professores de EBD:</strong> Prepare lições com facilidade</li>
+                        <li>🙏 <strong>Estudantes da Bíblia:</strong> Compartilhe insights</li>
+                        <li>👥 <strong>Grupos Pequenos:</strong> Acesse conteúdo de qualidade</li>
+                    </ul>
+                </div>
+                
+                <div class="about-features">
+                    <div class="feature-highlight">
+                        <i class="fas fa-rocket"></i>
+                        <div>
+                            <h4>Totalmente Gratuito</h4>
+                            <p>Plataforma 100% gratuita para a comunidade</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-highlight">
+                        <i class="fas fa-code"></i>
+                        <div>
+                            <h4>Código Aberto</h4>
+                            <p>Projeto open-source disponível no GitHub</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-highlight">
+                        <i class="fas fa-globe"></i>
+                        <div>
+                            <h4>Acessível</h4>
+                            <p>Funciona em qualquer dispositivo com internet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Esboços Bíblicos</h3>
+                    <p>Uma plataforma para criação, organização e compartilhamento de esboços bíblicos.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#features">Funcionalidades</a></li>
+                        <li><a href="#demo">Demonstração</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Desenvolvimento</h3>
+                    <ul>
+                        <li><a href="https://github.com/seuusuario/esbocos-biblicos" target="_blank">GitHub</a></li>
+<li><a href="#" onclick="showLoginModal()">API</a></li>
+                        <li><a href="#" onclick="showLoginModal()">Documentação</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contato@esbocosbiblicos.com</li>
+                        <li>
+                            <div class="social-links">
+                                <a href="https://github.com/seuusuario/esbocos-biblicos" class="social-link" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Esboços Bíblicos. Projeto Open Source.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modais -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Entrar na Plataforma</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="demo-notice">
+                    <i class="fas fa-info-circle"></i>
+                    <p>Esta é uma demonstração estática. A aplicação completa está em desenvolvimento.</p>
+                </div>
+                
+                <div class="auth-container">
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="loginEmail">E-mail</label>
+                            <input type="email" id="loginEmail" class="form-control" placeholder="seu@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loginPassword">Senha</label>
+                            <input type="password" id="loginPassword" class="form-control" placeholder="Sua senha">
+                        </div>
+                        
+                        <button type="button" class="btn btn-primary" style="width: 100%;" onclick="handleDemoLogin()">
+                            <i class="fas fa-sign-in-alt"></i> Entrar (Demo)
+                        </button>
+                    </form>
+                    
+                    <div class="social-login">
+                        <p style="text-align: center; margin: 1rem 0; color: #666;">Ou entre com:</p>
+                        <button class="social-btn" onclick="handleDemoLogin()">
+                            <i class="fab fa-google" style="color: #DB4437;"></i> Google
+                        </button>
+                        <button class="social-btn" onclick="handleDemoLogin()">
+                            <i class="fab fa-facebook" style="color: #4267B2;"></i> Facebook
+                        </button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p>Não tem uma conta? <a href="#" onclick="showRegisterModal()">Cadastre-se</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Criar Conta</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="demo-notice">
+                    <i class="fas fa-info-circle"></i>
+                    <p>Esta é uma demonstração estática. A aplicação completa está em desenvolvimento.</p>
+
+
+</div>
+                
+                <div class="auth-container">
+                    <form id="registerForm">
+                        <div class="form-group">
+                            <label for="regName">Nome Completo</label>
+                            <input type="text" id="regName" class="form-control" placeholder="Seu nome completo">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="regEmail">E-mail</label>
+                            <input type="email" id="regEmail" class="form-control" placeholder="seu@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="regPassword">Senha</label>
+                            <input type="password" id="regPassword" class="form-control" placeholder="Crie uma senha">
+                        </div>
+                        
+                        <button type="button" class="btn btn-primary" style="width: 100%;" onclick="handleDemoRegister()">
+                            <i class="fas fa-user-plus"></i> Criar Conta (Demo)
+                        </button>
+                    </form>
+                    
+                    <div class="social-login">
+                        <p style="text-align: center; margin: 1rem 0; color: #666;">Ou cadastre-se com:</p>
+                        <button class="social-btn" onclick="handleDemoRegister()">
+                            <i class="fab fa-google" style="color: #DB4437;"></i> Google
+                        </button>
+                        <button class="social-btn" onclick="handleDemoRegister()">
+                            <i class="fab fa-facebook" style="color: #4267B2;"></i> Facebook
+                        </button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p>Já tem uma conta? <a href="#" onclick="showLoginModal()">Fazer login</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
